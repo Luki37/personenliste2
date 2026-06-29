@@ -1,28 +1,32 @@
-const list = [
-  ["Homer", "Simpson", "36"],
-  ["Marge", "Simpson", "34"],
-  ["Bart", "Simpson", "10"],
-  ["Lisa", "Simpson", "8"],
-  ["Maggie", "Simpson", "1"],
-];
+const listFirstName = ["Ueli", "Sandra", "Hans", "Yvonne"];
+const listLastName = ["Möckli", "Ruh", "Fuchs", "Schönbächler"];
+const listAge = ["8", "6", "9", "12"];
 
 function add() {
   const content = document.createElement("div");
 
-  const randomPerson = list[Math.floor(Math.random() * list.length)];
-  console.log(randomPerson);
+  const randomFirstName =
+    listFirstName[Math.floor(Math.random() * listFirstName.length)];
+  console.log(randomFirstName);
+
+  const randomLastName =
+    listLastName[Math.floor(Math.random() * listLastName.length)];
+  console.log(randomLastName);
+
+  const randomAge = listAge[Math.floor(Math.random() * listAge.length)];
+  console.log(randomAge);
 
   const vorname = document.createTextNode("Vorname: ");
   const firstName = document.createElement("span");
-  firstName.textContent = randomPerson[0];
+  firstName.textContent = randomFirstName;
 
   const nachname = document.createTextNode("Nachname: ");
   const lastName = document.createElement("span");
-  lastName.textContent = randomPerson[1];
+  lastName.textContent = randomLastName;
 
   const alter = document.createTextNode("Alter: : ");
   const age = document.createElement("span");
-  age.textContent = randomPerson[2];
+  age.textContent = randomAge;
 
   content.classList.add("content");
 
